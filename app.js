@@ -139,7 +139,7 @@ function renderLayout(page) {
     <header class="site-header">
       <div class="container header-row">
         <a href="index.html" class="brand">
-          <img src="images/logo.svg" alt="" width="64" height="64">
+          <img src="logo.svg" alt="" width="64" height="64">
           <span><span class="brand-name">لمسة</span><span class="brand-tag">إكسسوارات وساعات ونظارات</span></span>
         </a>
         <nav class="nav" id="main-nav" aria-label="القائمة الرئيسية"><ul>${links}</ul></nav>
@@ -154,7 +154,7 @@ function renderLayout(page) {
     <footer class="site-footer">
       <div class="container footer-grid">
         <div class="footer-about">
-          <img src="images/logo.svg" alt="" width="64" height="64" loading="lazy">
+          <img src="logo.svg" alt="" width="64" height="64" loading="lazy">
           <p>لمسة: منصة إكسسوارات مختارة بعناية — قلائد وأساور وخواتم وساعات ونظارات بجودة مضمونة وتوصيل سريع.</p>
         </div>
         <div><h3>روابط سريعة</h3><ul>${links}</ul></div>
