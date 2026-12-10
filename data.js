@@ -8,7 +8,7 @@ const CATEGORIES = [
   { id: 'sunglasses', name: 'النظارات الشمسية', note: 'حماية بأناقة' },
 ]
 
-const img = (n) => `images/products/p${n}.jpg`
+const img = (n) => `p${n}.jpg`
 
 const PRODUCTS = [
   { id: 1, name: 'قلادة بأحجار كريمة ملوّنة', category: 'necklaces', price: 390, badge: 'الأكثر طلبًا', image: img(1), material: 'فضة عيار 925 وأحجار ملوّنة', warranty: 'سنة', description: 'قلادة راقية بسلسلة رفيعة وتدرّج من الأحجار الملوّنة، تمنح إطلالة المساء لمسة فخمة دون مبالغة.' },
